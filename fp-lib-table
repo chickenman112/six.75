@@ -1,0 +1,5 @@
+(fp_lib_table
+  (lib (name "random")(type "KiCad")(uri "C:/Users/maste/Documents/GitHub/random-keyboard-parts.pretty/Schematic Library")(options "")(descr ""))
+  (lib (name "3d_shapes")(type "KiCad")(uri "${KIPRJMOD}/MX_Alps_Hybrid/MX_Only.pretty")(options "")(descr ""))
+  (lib (name "SM04B-SRSS-TB_LF__SN_")(type "KiCad")(uri "${KIPRJMOD}/SM04B-SRSS-TB_LF__SN_")(options "")(descr ""))
+)
